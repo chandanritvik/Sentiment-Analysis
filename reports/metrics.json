@@ -1,0 +1,910 @@
+{
+  "eda": {
+    "n_reviews": 22636,
+    "n_duplicates_removed": 5,
+    "rating_counts": {
+      "1": 821,
+      "2": 1549,
+      "3": 2823,
+      "4": 4908,
+      "5": 12535
+    },
+    "median_words": 62,
+    "p90_words": 102,
+    "recommended_rate": 0.8188,
+    "departments": {
+      "Tops": 10047,
+      "Dresses": 6145,
+      "Bottoms": 3661,
+      "Intimate": 1650,
+      "Jackets": 1002,
+      "Trend": 118
+    }
+  },
+  "binary": {
+    "task": "binary",
+    "n_total": 19813,
+    "splits": {
+      "train": 13868,
+      "val": 1982,
+      "test": 3963
+    },
+    "positive_rate": 0.8804,
+    "baseline_majority": {
+      "accuracy": 0.8804,
+      "macro_f1": 0.4682
+    },
+    "models": {
+      "logreg": {
+        "threshold": 0.3124,
+        "n": 3963,
+        "accuracy": 0.9513,
+        "macro_f1": 0.8777,
+        "weighted_f1": 0.9499,
+        "precision_pos": 0.9645,
+        "recall_pos": 0.9808,
+        "f1_pos": 0.9726,
+        "precision_neg": 0.8386,
+        "recall_neg": 0.7342,
+        "f1_neg": 0.7829,
+        "roc_auc": 0.9722,
+        "pr_auc": 0.9953,
+        "brier": 0.0438,
+        "log_loss": 0.1619,
+        "support": {
+          "negative": 474,
+          "positive": 3489
+        },
+        "confusion_matrix": [
+          [
+            348,
+            126
+          ],
+          [
+            67,
+            3422
+          ]
+        ],
+        "baseline_always_positive": 0.8804,
+        "baseline_accuracy": 0.8804,
+        "val_macro_f1": 0.8811,
+        "fit_seconds": 1.1
+      },
+      "calibrated_logreg": {
+        "threshold": 0.4661,
+        "n": 3963,
+        "accuracy": 0.9495,
+        "macro_f1": 0.8711,
+        "weighted_f1": 0.9476,
+        "precision_pos": 0.9613,
+        "recall_pos": 0.9822,
+        "f1_pos": 0.9716,
+        "precision_neg": 0.8442,
+        "recall_neg": 0.7089,
+        "f1_neg": 0.7706,
+        "roc_auc": 0.9722,
+        "pr_auc": 0.9954,
+        "brier": 0.0368,
+        "log_loss": 0.1282,
+        "support": {
+          "negative": 474,
+          "positive": 3489
+        },
+        "confusion_matrix": [
+          [
+            336,
+            138
+          ],
+          [
+            62,
+            3427
+          ]
+        ],
+        "baseline_always_positive": 0.8804,
+        "baseline_accuracy": 0.8804,
+        "val_macro_f1": 0.8811,
+        "fit_seconds": 1.1
+      },
+      "linear_svc": {
+        "threshold": 0.4544,
+        "n": 3963,
+        "accuracy": 0.9498,
+        "macro_f1": 0.8722,
+        "weighted_f1": 0.948,
+        "precision_pos": 0.9618,
+        "recall_pos": 0.9819,
+        "f1_pos": 0.9718,
+        "precision_neg": 0.8429,
+        "recall_neg": 0.7131,
+        "f1_neg": 0.7726,
+        "roc_auc": 0.9693,
+        "pr_auc": 0.9945,
+        "brier": 0.0837,
+        "log_loss": 0.3216,
+        "support": {
+          "negative": 474,
+          "positive": 3489
+        },
+        "confusion_matrix": [
+          [
+            338,
+            136
+          ],
+          [
+            63,
+            3426
+          ]
+        ],
+        "baseline_always_positive": 0.8804,
+        "baseline_accuracy": 0.8804,
+        "val_macro_f1": 0.8817,
+        "fit_seconds": 1.0
+      },
+      "complement_nb": {
+        "threshold": 0.5999,
+        "n": 3963,
+        "accuracy": 0.9422,
+        "macro_f1": 0.8642,
+        "weighted_f1": 0.9425,
+        "precision_pos": 0.9687,
+        "recall_pos": 0.9656,
+        "f1_pos": 0.9671,
+        "precision_neg": 0.7526,
+        "recall_neg": 0.77,
+        "f1_neg": 0.7612,
+        "roc_auc": 0.9652,
+        "pr_auc": 0.9946,
+        "brier": 0.0461,
+        "log_loss": 0.1773,
+        "support": {
+          "negative": 474,
+          "positive": 3489
+        },
+        "confusion_matrix": [
+          [
+            365,
+            109
+          ],
+          [
+            120,
+            3369
+          ]
+        ],
+        "baseline_always_positive": 0.8804,
+        "baseline_accuracy": 0.8804,
+        "val_macro_f1": 0.8682,
+        "fit_seconds": 1.0
+      },
+      "sgd_log": {
+        "threshold": 0.349,
+        "n": 3963,
+        "accuracy": 0.9518,
+        "macro_f1": 0.8813,
+        "weighted_f1": 0.9509,
+        "precision_pos": 0.9674,
+        "recall_pos": 0.9782,
+        "f1_pos": 0.9728,
+        "precision_neg": 0.8253,
+        "recall_neg": 0.7574,
+        "f1_neg": 0.7899,
+        "roc_auc": 0.9713,
+        "pr_auc": 0.9951,
+        "brier": 0.0409,
+        "log_loss": 0.1477,
+        "support": {
+          "negative": 474,
+          "positive": 3489
+        },
+        "confusion_matrix": [
+          [
+            359,
+            115
+          ],
+          [
+            76,
+            3413
+          ]
+        ],
+        "baseline_always_positive": 0.8804,
+        "baseline_accuracy": 0.8804,
+        "val_macro_f1": 0.8847,
+        "fit_seconds": 1.0
+      }
+    },
+    "best_model": "sgd_log",
+    "best_threshold": 0.349,
+    "macro_f1_ci95": {
+      "mean": 0.8812,
+      "lo": 0.865,
+      "hi": 0.8978
+    },
+    "top_coefficients": {
+      "positive": [
+        [
+          "love",
+          12.5917
+        ],
+        [
+          "great",
+          10.0123
+        ],
+        [
+          "perfect",
+          9.7107
+        ],
+        [
+          "little",
+          9.7027
+        ],
+        [
+          "comfortable",
+          8.6322
+        ],
+        [
+          "beautiful",
+          7.3978
+        ],
+        [
+          "gorgeous",
+          6.9674
+        ],
+        [
+          "soft",
+          6.6323
+        ],
+        [
+          "unique",
+          6.3213
+        ],
+        [
+          "bit",
+          6.0657
+        ],
+        [
+          "nice",
+          5.7818
+        ],
+        [
+          "comfy",
+          5.7315
+        ],
+        [
+          "lovely",
+          5.4218
+        ],
+        [
+          "happy",
+          5.2808
+        ],
+        [
+          "fun",
+          5.2537
+        ],
+        [
+          "stunning",
+          5.2245
+        ],
+        [
+          "cute",
+          5.2031
+        ],
+        [
+          "casual",
+          5.1409
+        ],
+        [
+          "amazing",
+          5.0107
+        ],
+        [
+          "perfectly",
+          4.8001
+        ]
+      ],
+      "negative": [
+        [
+          "disappointed",
+          -12.3459
+        ],
+        [
+          "wanted love",
+          -11.448
+        ],
+        [
+          "unflattering",
+          -9.4031
+        ],
+        [
+          "going back",
+          -7.7183
+        ],
+        [
+          "poor",
+          -7.4177
+        ],
+        [
+          "cheap",
+          -7.4066
+        ],
+        [
+          "huge",
+          -7.0726
+        ],
+        [
+          "bad",
+          -7.0612
+        ],
+        [
+          "return",
+          -6.7097
+        ],
+        [
+          "horrible",
+          -6.7007
+        ],
+        [
+          "awful",
+          -6.4802
+        ],
+        [
+          "returned",
+          -6.0316
+        ],
+        [
+          "disappointing",
+          -5.9467
+        ],
+        [
+          "sad",
+          -5.8987
+        ],
+        [
+          "wanted",
+          -5.6345
+        ],
+        [
+          "way",
+          -5.5551
+        ],
+        [
+          "returning",
+          -5.4966
+        ],
+        [
+          "strange",
+          -5.2364
+        ],
+        [
+          "fabric",
+          -5.216
+        ],
+        [
+          "terrible",
+          -5.0909
+        ]
+      ]
+    },
+    "log_odds": {
+      "0": [
+        [
+          "disappointed",
+          22.532
+        ],
+        [
+          "cheap",
+          18.223
+        ],
+        [
+          "huge",
+          18.053
+        ],
+        [
+          "unflattering",
+          17.641
+        ],
+        [
+          "looked",
+          17.333
+        ],
+        [
+          "wanted",
+          16.386
+        ],
+        [
+          "unfortunately",
+          14.716
+        ],
+        [
+          "poor",
+          14.333
+        ],
+        [
+          "bad",
+          13.854
+        ],
+        [
+          "return",
+          13.822
+        ],
+        [
+          "returned",
+          13.739
+        ],
+        [
+          "back",
+          13.156
+        ],
+        [
+          "way",
+          12.993
+        ],
+        [
+          "disappointing",
+          12.832
+        ],
+        [
+          "returning",
+          12.348
+        ]
+      ],
+      "1": [
+        [
+          "love",
+          18.145
+        ],
+        [
+          "great",
+          17.238
+        ],
+        [
+          "perfect",
+          15.143
+        ],
+        [
+          "comfortable",
+          13.369
+        ],
+        [
+          "little",
+          12.663
+        ],
+        [
+          "soft",
+          11.989
+        ],
+        [
+          "jean",
+          10.014
+        ],
+        [
+          "summer",
+          9.783
+        ],
+        [
+          "wear",
+          9.592
+        ],
+        [
+          "size",
+          8.961
+        ],
+        [
+          "fit",
+          8.909
+        ],
+        [
+          "bit",
+          8.894
+        ],
+        [
+          "flattering",
+          8.552
+        ],
+        [
+          "bought",
+          8.526
+        ],
+        [
+          "perfectly",
+          8.508
+        ]
+      ]
+    },
+    "example_explanation": {
+      "positive": [
+        [
+          "tee",
+          0.7601
+        ],
+        [
+          "nice",
+          0.5851
+        ],
+        [
+          "perfect",
+          0.5076
+        ],
+        [
+          "today",
+          0.3446
+        ],
+        [
+          "always",
+          0.3114
+        ],
+        [
+          "jean",
+          0.2376
+        ],
+        [
+          "everything",
+          0.2243
+        ],
+        [
+          "classic",
+          0.1998
+        ],
+        [
+          "opinion",
+          0.1742
+        ],
+        [
+          "lightweight",
+          0.169
+        ]
+      ],
+      "negative": [
+        [
+          "boxy",
+          -0.2904
+        ],
+        [
+          "fabric",
+          -0.2762
+        ],
+        [
+          "could",
+          -0.2291
+        ],
+        [
+          "cropped",
+          -0.2168
+        ],
+        [
+          "reviewer said",
+          -0.2142
+        ],
+        [
+          "also",
+          -0.2045
+        ],
+        [
+          "mail",
+          -0.1596
+        ],
+        [
+          "called",
+          -0.1399
+        ],
+        [
+          "fit go",
+          -0.1198
+        ],
+        [
+          "cotton fabric",
+          -0.114
+        ]
+      ]
+    }
+  },
+  "multiclass": {
+    "task": "multiclass",
+    "n_total": 22636,
+    "models": {
+      "logreg_5class": {
+        "n": 4528,
+        "accuracy": 0.631,
+        "macro_f1": 0.4718,
+        "weighted_f1": 0.6348,
+        "quadratic_weighted_kappa": 0.7274,
+        "per_class": {
+          "1": {
+            "precision": 0.4091,
+            "recall": 0.3293,
+            "f1-score": 0.3649,
+            "support": 164
+          },
+          "2": {
+            "precision": 0.3114,
+            "recall": 0.3516,
+            "f1-score": 0.3303,
+            "support": 310
+          },
+          "3": {
+            "precision": 0.3965,
+            "recall": 0.4035,
+            "f1-score": 0.4,
+            "support": 565
+          },
+          "4": {
+            "precision": 0.4329,
+            "recall": 0.4633,
+            "f1-score": 0.4476,
+            "support": 982
+          },
+          "5": {
+            "precision": 0.831,
+            "recall": 0.8022,
+            "f1-score": 0.8163,
+            "support": 2507
+          }
+        },
+        "confusion_matrix": [
+          [
+            54,
+            56,
+            37,
+            10,
+            7
+          ],
+          [
+            34,
+            109,
+            121,
+            33,
+            13
+          ],
+          [
+            33,
+            115,
+            228,
+            147,
+            42
+          ],
+          [
+            7,
+            47,
+            126,
+            455,
+            347
+          ],
+          [
+            4,
+            23,
+            63,
+            406,
+            2011
+          ]
+        ],
+        "baseline_accuracy": 0.5537
+      },
+      "ridge_ordinal": {
+        "n": 4528,
+        "mae": 0.5488,
+        "rmse": 0.72,
+        "accuracy_rounded": 0.5762,
+        "quadratic_weighted_kappa": 0.7122,
+        "off_by_at_most_one": 0.9565,
+        "note": "treats stars as a continuous ordinal target"
+      }
+    }
+  },
+  "aspects": {
+    "task": "aspects",
+    "scorer": "model",
+    "n_reviews": 22636,
+    "n_mentions": 58999,
+    "reviews_per_rating": {
+      "1": 821,
+      "2": 1549,
+      "3": 2823,
+      "4": 4908,
+      "5": 12535
+    },
+    "aspects": [
+      {
+        "aspect": "style_look",
+        "aspect_label": "Style & look",
+        "mentions": 17477,
+        "negative_rate": 0.1102,
+        "positive_rate": 0.8898,
+        "mean_score": 0.7796,
+        "mean_rating": 4.1641
+      },
+      {
+        "aspect": "fit_sizing",
+        "aspect_label": "Fit & sizing",
+        "mentions": 16920,
+        "negative_rate": 0.1109,
+        "positive_rate": 0.8891,
+        "mean_score": 0.7545,
+        "mean_rating": 4.1846
+      },
+      {
+        "aspect": "fabric_quality",
+        "aspect_label": "Fabric & quality",
+        "mentions": 11687,
+        "negative_rate": 0.1853,
+        "positive_rate": 0.8147,
+        "mean_score": 0.7006,
+        "mean_rating": 4.0935
+      },
+      {
+        "aspect": "shipping_service",
+        "aspect_label": "Shipping & service",
+        "mentions": 5811,
+        "negative_rate": 0.2996,
+        "positive_rate": 0.7004,
+        "mean_score": 0.5922,
+        "mean_rating": 3.8281
+      },
+      {
+        "aspect": "comfort",
+        "aspect_label": "Comfort",
+        "mentions": 4865,
+        "negative_rate": 0.0643,
+        "positive_rate": 0.9357,
+        "mean_score": 0.8667,
+        "mean_rating": 4.475
+      },
+      {
+        "aspect": "value_price",
+        "aspect_label": "Value & price",
+        "mentions": 2239,
+        "negative_rate": 0.2863,
+        "positive_rate": 0.7137,
+        "mean_score": 0.6017,
+        "mean_rating": 3.8638
+      }
+    ],
+    "mention_share_by_rating": {
+      "Comfort": {
+        "1": 8.89,
+        "2": 10.78,
+        "3": 13.04,
+        "4": 20.88,
+        "5": 25.78
+      },
+      "Fabric & quality": {
+        "1": 60.05,
+        "2": 59.46,
+        "3": 58.27,
+        "4": 52.34,
+        "5": 48.34
+      },
+      "Fit & sizing": {
+        "1": 62.61,
+        "2": 72.95,
+        "3": 79.28,
+        "4": 78.95,
+        "5": 73.1
+      },
+      "Shipping & service": {
+        "1": 40.56,
+        "2": 41.77,
+        "3": 38.29,
+        "4": 28.02,
+        "5": 18.95
+      },
+      "Style & look": {
+        "1": 73.81,
+        "2": 79.28,
+        "3": 81.93,
+        "4": 78.95,
+        "5": 75.43
+      },
+      "Value & price": {
+        "1": 21.92,
+        "2": 14.53,
+        "3": 12.96,
+        "4": 8.5,
+        "5": 8.38
+      }
+    },
+    "low_star_negative_rate": {
+      "Comfort": 0.5875,
+      "Fabric & quality": 0.773,
+      "Fit & sizing": 0.6496,
+      "Shipping & service": 0.8031,
+      "Style & look": 0.6265,
+      "Value & price": 0.8321
+    },
+    "low_star_mentions": {
+      "Comfort": 240,
+      "Fabric & quality": 1414,
+      "Fit & sizing": 1644,
+      "Shipping & service": 980,
+      "Style & look": 1834,
+      "Value & price": 405
+    },
+    "complaint_examples": {
+      "Comfort": [
+        "2 small (about 1'' long) and 1 huge (about 2'' x 3''). very itchy so i cut them out. then the thread left behind was plasticy and even more itchy! how can you make an intimates item with such itchy tags? not comfortable at all! also - i love bralettes and wear them all the time including to work. i ",
+        "stiff or new. i am very disappointed by the quality of the item that i received. undoubtedly this one is going back. dear retailer - please make sure that you do not send pre-owend clothing articles to"
+      ],
+      "Fabric & quality": [
+        "the tulle feels and looks cheap and the slip has an awkward tight shape underneath. not at all what is looks like or is described as. sadly will be returning",
+        "itchy"
+      ],
+      "Fit & sizing": [
+        "the tulle feels and looks cheap and the slip has an awkward tight shape underneath. not at all what is looks like or is described as. sadly will be returning",
+        "Huge disappointment. I have been waiting for this sweater coat to ship for weeks and i was so excited for it to arrive. this coat is not true to size and made me look short and squat. the sleeves are very wide (although long). as a light weight fall coat the sleeves don't need to be as wide because "
+      ],
+      "Shipping & service": [
+        "it just did not work on me. i returned this dress",
+        "the tulle feels and looks cheap and the slip has an awkward tight shape underneath. not at all what is looks like or is described as. sadly will be returning"
+      ],
+      "Style & look": [
+        "shortening and narrowing the skirt would take away from the embellishment of the garment. i love the color and the idea of the style",
+        "the tulle feels and looks cheap and the slip has an awkward tight shape underneath. not at all what is looks like or is described as. sadly will be returning"
+      ],
+      "Value & price": [
+        "the tulle feels and looks cheap and the slip has an awkward tight shape underneath. not at all what is looks like or is described as. sadly will be returning",
+        "but still not worth what i paid. definitely going back"
+      ]
+    },
+    "score_rating_correlation": {
+      "style_look": 0.6807,
+      "fit_sizing": 0.6978,
+      "fabric_quality": 0.6819,
+      "shipping_service": 0.6773,
+      "comfort": 0.6057,
+      "value_price": 0.6919
+    }
+  },
+  "runtime_seconds": 30.2,
+  "transformer": {
+    "task": "transformer",
+    "n_total": 19813,
+    "train": {
+      "output_dir": "/Users/chandanr/projects/git/Sentiment-Analysis/artifacts/transformer",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.1507,
+          "val_macro_f1": 0.8883
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.0761,
+          "val_macro_f1": 0.9055
+        }
+      ],
+      "best_val_macro_f1": 0.9055
+    },
+    "metrics": {
+      "threshold": 0.5,
+      "n": 3963,
+      "accuracy": 0.9604,
+      "macro_f1": 0.908,
+      "weighted_f1": 0.9608,
+      "precision_pos": 0.9809,
+      "recall_pos": 0.9739,
+      "f1_pos": 0.9774,
+      "precision_neg": 0.8176,
+      "recall_neg": 0.8608,
+      "f1_neg": 0.8386,
+      "roc_auc": 0.9843,
+      "pr_auc": 0.9973,
+      "brier": 0.0324,
+      "log_loss": 0.1211,
+      "support": {
+        "negative": 474,
+        "positive": 3489
+      },
+      "confusion_matrix": [
+        [
+          408,
+          66
+        ],
+        [
+          91,
+          3398
+        ]
+      ],
+      "baseline_always_positive": 0.8804,
+      "baseline_accuracy": 0.8804,
+      "fit_seconds": 949.4
+    }
+  }
+}

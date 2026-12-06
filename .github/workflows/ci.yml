@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install package
+        run: pip install -e ".[dev]"
+
+      - name: Download NLTK corpora
+        run: |
+          python - <<'EOF'
+          import nltk
+          for pkg in ("punkt", "punkt_tab", "wordnet", "stopwords", "omw-1.4", "vader_lexicon"):
+              nltk.download(pkg, quiet=True)
+          EOF
+
+      - name: Run tests
+        run: pytest -q

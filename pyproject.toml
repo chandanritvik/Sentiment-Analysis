@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentiment-analysis"
+version = "1.0.0"
+description = "Binary sentiment and aspect-level analysis of women's e-commerce clothing reviews"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Chandan Ritvik" }]
+keywords = ["nlp", "sentiment-analysis", "aspect-based-sentiment", "scikit-learn"]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "nltk>=3.8",
+    "joblib>=1.3",
+    "matplotlib>=3.7",
+    "seaborn>=0.12",
+    "wordcloud>=1.9",
+]
+
+[project.optional-dependencies]
+transformer = ["torch>=2.0", "transformers>=4.30"]
+app = ["streamlit>=1.30"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+sentiment-analysis = "sentiment_analysis.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
